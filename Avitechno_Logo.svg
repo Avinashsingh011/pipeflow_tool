@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<circle cx="128" cy="128" r="110" fill="#1f9d8a"/>
+<circle cx="128" cy="128" r="100" fill="#0b1220"/>
+<text x="128" y="145" font-size="110" text-anchor="middle" fill="#55d6be" font-family="Segoe UI">A</text>
+<text x="128" y="225" font-size="20" text-anchor="middle" fill="white">AVITECHNO</text>
+</svg>

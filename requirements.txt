@@ -1,0 +1,2 @@
+# No dependencies required for normal use.
+# PyInstaller is installed by Build_EXE.bat when packaging.
